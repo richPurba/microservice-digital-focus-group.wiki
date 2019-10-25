@@ -1,5 +1,7 @@
 The eCommerce platform we are building is a hypothetical architecture but we are trying to make it as real as possible.
 In order to make it easier for any established business to transform their business into digital webstore, they need an eCommerce platform that allows them to separate all the functionalities from all their department and work in parallel to deliver their contents. We are building that modular structure for them and we can start from the following set up.
+
+In this section, we start with MicroFront-ends
 # Layout
 The Layout of the webstore is where we can manipulate a Single Web Page application into some modular structure with microFront-ends architecture. In the layout, we generally have the following structure:
 ## Header
