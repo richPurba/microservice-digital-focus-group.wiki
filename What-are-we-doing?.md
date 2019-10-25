@@ -8,7 +8,7 @@ The Layout of the webstore is where we can manipulate a Single Web Page applicat
 This is where we put some of important images from the companies. This can be a hero image, combination of small pictures and some elements of actions (such as cart, logins, etc)
 ## Footer
 We put some detailed information from the company and other URLs for other web pages
-## Structure
+## Main
 Structure is where the main sections of the layout sits. This is where the user can put many of their preferred website structure and even modify them at their will in the future. The structure contains elements or components. We can start with the structure where there is a big hero banner with an image. Let's start with this small starting point.
 
 ## Routing
